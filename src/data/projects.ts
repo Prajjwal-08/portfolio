@@ -41,20 +41,19 @@ export const projects: Project[] = [
     image: "/king joinery.png",
     tags: ["Web Design", "Tailwind CSS", "JavaScript", "Responsive"],
   },
-  {
-    id: "file-management-system",
-    title: "File Management System",
-    description:
-      "A Laravel solution for secure file handling, user roles, folder management, and administrative controls.",
-    image: "/file-mgmt.jpeg",
-    tags: ["Laravel", "PHP", "MySQL", "Authentication"],
-    github: "https://github.com/Prajjwal-08/File-Management-System",
-  },
+  // {
+  //   id: "file-management-system",
+  //   title: "File Management System",
+  //   description:
+  //     "A Laravel solution for secure file handling, user roles, folder management, and administrative controls.",
+  //   image: "/file-mgmt.jpeg",
+  //   tags: ["Laravel", "PHP", "MySQL", "Authentication"],
+  // },
   {
     id: "astrology-web",
     title: "Astrology Web",
     description:
-      "A WordPress-based astrology platform offering horoscope services, appointment booking, and a modern responsive UI.",
+    "A WordPress-based astrology platform offering horoscope services, appointment booking, and a modern responsive UI.",
     image: "/astrologer.jpg",
     tags: ["WordPress", "UI/UX", "PHP", "E-Commerce"],
   },

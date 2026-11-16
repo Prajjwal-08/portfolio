@@ -6,7 +6,7 @@ import { db } from '@/lib/firebase';
 import { collection, addDoc } from 'firebase/firestore';
 import { Mail, Send, CheckCircle2, AlertCircle, MessageSquare, Linkedin, Github, Instagram } from 'lucide-react';
 
-export default function ContactPage() {
+export default function ContactSection() {
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [message, setMessage] = useState('');
@@ -55,17 +55,17 @@ export default function ContactPage() {
   };
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
+    <section id="contact" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 md:py-10 scroll-mt-24">
       {/* Header */}
-      <div className="text-center max-w-2xl mx-auto mb-12 space-y-3">
+      <div className="text-center max-w-2xl mx-auto mb-8 space-y-3">
         <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-[#1cdce8]">
           <MessageSquare className="w-3.5 h-3.5" />
           <span>Let&apos;s Build Together</span>
         </div>
 
-        <h1 className="text-4xl sm:text-5xl font-bold text-white tracking-tight">
+        <h2 className="text-4xl sm:text-5xl font-bold text-white tracking-tight">
           Get in <span className="text-[#1cdce8]">Touch</span>
-        </h1>
+        </h2>
 
         <p className="text-gray-300 text-sm sm:text-base italic">
           &ldquo;Optimism is an occupational hazard of programming: feedback is treatment.&rdquo;
@@ -86,7 +86,7 @@ export default function ContactPage() {
           </div>
 
           <div className="space-y-3 text-center sm:text-left">
-            <h2 className="text-xl font-bold text-white">Connect on Social Media</h2>
+            <h3 className="text-xl font-bold text-white">Connect on Social Media</h3>
             <p className="text-sm text-gray-300">
               Have an idea, project inquiry, or just want to chat about web technology? Feel free to connect!
             </p>
@@ -141,10 +141,10 @@ export default function ContactPage() {
         {/* Right Column: Contact Form */}
         <div className="lg:col-span-7 p-8 sm:p-10 rounded-2xl glow-card">
           <form onSubmit={handleSubmit} className="space-y-6">
-            <h2 className="text-2xl font-bold text-white flex items-center gap-2">
+            <h3 className="text-2xl font-bold text-white flex items-center gap-2">
               <Mail className="w-6 h-6 text-[#1cdce8]" />
               Send a Message
-            </h2>
+            </h3>
 
             {status && (
               <div
@@ -225,6 +225,7 @@ export default function ContactPage() {
           </form>
         </div>
       </div>
-    </div>
+    </section>
   );
 }
+

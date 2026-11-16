@@ -5,7 +5,7 @@ import Image from 'next/image';
 import { projects } from '@/data/projects';
 import { ExternalLink, Github, FolderGit2, Search } from 'lucide-react';
 
-export default function ProjectsPage() {
+export default function ProjectsSection() {
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedTag, setSelectedTag] = useState<string>('All');
 
@@ -21,17 +21,17 @@ export default function ProjectsPage() {
   });
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
+    <section id="projects" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 md:py-10 scroll-mt-24">
       {/* Header */}
-      <div className="text-center max-w-3xl mx-auto mb-12 space-y-4">
+      <div className="text-center max-w-3xl mx-auto mb-8 space-y-4">
         <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-[#1cdce8]">
           <FolderGit2 className="w-3.5 h-3.5" />
           <span>Featured Work & Creations</span>
         </div>
 
-        <h1 className="text-4xl sm:text-5xl font-bold text-white tracking-tight">
+        <h2 className="text-4xl sm:text-5xl font-bold text-white tracking-tight">
           Featured <span className="bg-gradient-to-r from-[#1cdce8] via-[#bb77ed] to-[#f34a62] bg-clip-text text-transparent">Projects</span>
-        </h1>
+        </h2>
 
         <p className="text-gray-300 text-base sm:text-lg">
           A showcase of web applications, custom APIs, and digital platforms built with a focus on
@@ -83,15 +83,17 @@ export default function ProjectsPage() {
                   src={project.image}
                   alt={project.title}
                   fill
-                  className="object-contain p-4 group-hover:scale-105 transition-transform duration-500"
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                  loading="lazy"
+                  className="object-contain p-4 group-hover:scale-105 transition-transform duration-300"
                 />
               </div>
 
               {/* Content */}
               <div className="p-6 space-y-3">
-                <h2 className="text-xl font-bold text-white group-hover:text-[#1cdce8] transition-colors">
+                <h3 className="text-xl font-bold text-white group-hover:text-[#1cdce8] transition-colors">
                   {project.title}
-                </h2>
+                </h3>
 
                 <p className="text-sm text-gray-300 leading-relaxed line-clamp-3">
                   {project.description}
@@ -161,6 +163,7 @@ export default function ProjectsPage() {
           </button>
         </div>
       )}
-    </div>
+    </section>
   );
 }
+

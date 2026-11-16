@@ -11,6 +11,33 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+  experimental: {
+    allowedDevOrigins: ['192.168.0.2:3000', '*.ngrok-free.app'],
+  },
+  async redirects() {
+    return [
+      {
+        source: '/about',
+        destination: '/#about',
+        permanent: true,
+      },
+      {
+        source: '/skills',
+        destination: '/#skills',
+        permanent: true,
+      },
+      {
+        source: '/projects',
+        destination: '/#projects',
+        permanent: true,
+      },
+      {
+        source: '/contact',
+        destination: '/#contact',
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;

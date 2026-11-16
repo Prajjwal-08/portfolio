@@ -21,13 +21,6 @@ export const education: TimelineItem[] = [
     period: "2021 - 2023",
     type: "education",
   },
-  {
-    title: "Senior Secondary (12th)",
-    organization: "Vidyasthali Public School",
-    description: "Commerce stream with strong mathematical and analytical foundation.",
-    period: "2019 - 2020",
-    type: "education",
-  },
 ];
 
 export const experience: TimelineItem[] = [
@@ -35,7 +28,7 @@ export const experience: TimelineItem[] = [
     title: "Full Stack Developer",
     organization: "Programmates Pvt Ltd",
     description:
-      "Developing high-performance, dynamic web platforms, custom APIs, and e-commerce solutions with PHP, Laravel, CodeIgniter, WordPress, and Shopify.",
+        "Developing high-performance, dynamic web platforms, custom APIs, and modern web solutions with PHP, Laravel, Next.js, React, and WordPress.",
     period: "Aug, 2023 - Present",
     type: "experience",
   },

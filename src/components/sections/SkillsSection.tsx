@@ -3,11 +3,11 @@
 import { useState } from 'react';
 import Image from 'next/image';
 import { skills } from '@/data/skills';
-import { Wrench, Sparkles, Code2, Database, ShoppingBag, Cpu } from 'lucide-react';
+import { Wrench, Sparkles } from 'lucide-react';
 
 const categories = ['All', 'Frontend', 'Backend', 'CMS & E-commerce', 'Tools & Cloud'] as const;
 
-export default function SkillsPage() {
+export default function SkillsSection() {
   const [activeCategory, setActiveCategory] = useState<string>('All');
 
   const filteredSkills =
@@ -16,18 +16,18 @@ export default function SkillsPage() {
       : skills.filter((skill) => skill.category === activeCategory);
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
+    <section id="skills" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 md:py-10 scroll-mt-24">
       {/* Header section with illustration */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center mb-16">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center mb-10">
         <div className="lg:col-span-7 space-y-5">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs text-[#1cdce8]">
             <Wrench className="w-3.5 h-3.5" />
             <span>Tech Stack & Tools</span>
           </div>
 
-          <h1 className="text-4xl sm:text-5xl font-bold text-white tracking-tight">
+          <h2 className="text-4xl sm:text-5xl font-bold text-white tracking-tight">
             Technical <span className="text-[#1cdce8]">Skills</span>
-          </h1>
+          </h2>
 
           <p className="text-gray-300 text-lg leading-relaxed">
             I possess a diverse set of technical skills that enable me to tackle complex engineering
@@ -73,7 +73,7 @@ export default function SkillsPage() {
 
       {/* Skills Grid */}
       <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-5">
-        {filteredSkills.map((skill, index) => (
+        {filteredSkills.map((skill) => (
           <div
             key={skill.name}
             className="group relative p-5 rounded-2xl glow-card flex flex-col items-center justify-center text-center transition-all duration-300 hover:scale-105"
@@ -93,9 +93,9 @@ export default function SkillsPage() {
             </div>
 
             {/* Skill Name */}
-            <h2 className="text-sm font-semibold text-white group-hover:text-[#1cdce8] transition-colors">
+            <h3 className="text-sm font-semibold text-white group-hover:text-[#1cdce8] transition-colors">
               {skill.name}
-            </h2>
+            </h3>
 
             {/* Category Pill */}
             <span className="text-[10px] text-gray-400 mt-1 uppercase tracking-wider">
@@ -106,17 +106,18 @@ export default function SkillsPage() {
       </div>
 
       {/* Highlights summary */}
-      <div className="mt-16 p-6 sm:p-8 rounded-2xl bg-gradient-to-r from-[#1a1b2e] to-[#131420] border border-white/10 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div className="mt-10 p-6 sm:p-8 rounded-2xl bg-gradient-to-r from-[#1a1b2e] to-[#131420] border border-white/10 flex flex-col md:flex-row items-center justify-between gap-6">
         <div className="space-y-1 text-center md:text-left">
-          <h2 className="text-xl font-bold text-white flex items-center justify-center md:justify-start gap-2">
+          <h3 className="text-xl font-bold text-white flex items-center justify-center md:justify-start gap-2">
             <Sparkles className="w-5 h-5 text-[#bb77ed]" />
             Continuous Learning & Adaptability
-          </h2>
+          </h3>
           <p className="text-sm text-gray-400">
             Currently deepening expertise in Next.js 15, TypeScript, cloud deployments, and modern full-stack architectures.
           </p>
         </div>
       </div>
-    </div>
+    </section>
   );
 }
+

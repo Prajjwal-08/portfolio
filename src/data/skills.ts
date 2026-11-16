@@ -7,20 +7,20 @@ export interface Skill {
 
 export const skills: Skill[] = [
   // Frontend
+  { name: "React / React Native", category: "Frontend", icon: "/react.svg" },
+  { name: "Next.js", category: "Frontend", icon: "/next.svg" },
   { name: "JavaScript", category: "Frontend", icon: "/js1.png" },
   { name: "Tailwind CSS", category: "Frontend", icon: "/Tailwind.png" },
   { name: "HTML5", category: "Frontend", icon: "/html.png" },
-  { name: "CSS3", category: "Frontend", icon: "/css.png" },
-  { name: "Svelte", category: "Frontend", icon: "/svelte.png" },
 
   // Backend
-  { name: "PHP", category: "Backend", icon: "/php.png" },
   { name: "Laravel", category: "Backend", icon: "/laravel.png" },
-  { name: "CodeIgniter", category: "Backend", icon: "/ci.png" },
+  { name: "PHP", category: "Backend", icon: "/php.png" },
+  { name: "Node.js", category: "Backend", icon: "/node.svg" },
+  { name: "MySQL", category: "Backend", icon: "/mysql.svg" },
 
   // CMS & E-commerce
   { name: "WordPress", category: "CMS & E-commerce", icon: "/wordpress.png" },
-  { name: "Shopify", category: "CMS & E-commerce", icon: "/shopify.webp" },
 
   // Tools & Cloud
   { name: "Firebase", category: "Tools & Cloud", icon: "/firebase.png" },
