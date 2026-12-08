@@ -34,8 +34,9 @@ export default function ProjectsSection() {
         </h2>
 
         <p className="text-gray-300 text-base sm:text-lg">
-          A showcase of web applications, custom APIs, and digital platforms built with a focus on
-          clean code, intuitive UX, and real-world impact.
+          A showcase of <span className="text-[#1cdce8] font-medium">AI &amp; LLM applications</span>,
+          full-stack web platforms, e-commerce solutions, and structured digital workflows built for
+          real-world business impact.
         </p>
 
         {/* Search & Filter Bar */}

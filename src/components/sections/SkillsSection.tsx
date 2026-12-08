@@ -5,7 +5,15 @@ import Image from 'next/image';
 import { skills } from '@/data/skills';
 import { Wrench, Sparkles } from 'lucide-react';
 
-const categories = ['All', 'Frontend', 'Backend', 'CMS & E-commerce', 'Tools & Cloud'] as const;
+const categories = [
+  'All',
+  'AI & Automation',
+  'Frontend',
+  'Backend',
+  'CMS & E-commerce',
+  'Operations & Soft Skills',
+  'Tools & Cloud',
+] as const;
 
 export default function SkillsSection() {
   const [activeCategory, setActiveCategory] = useState<string>('All');
@@ -22,17 +30,18 @@ export default function SkillsSection() {
         <div className="lg:col-span-7 space-y-5">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs text-[#1cdce8]">
             <Wrench className="w-3.5 h-3.5" />
-            <span>Tech Stack & Tools</span>
+            <span>AI, Full Stack &amp; Business Operations</span>
           </div>
 
           <h2 className="text-4xl sm:text-5xl font-bold text-white tracking-tight">
-            Technical <span className="text-[#1cdce8]">Skills</span>
+            Skills &amp; <span className="text-[#1cdce8]">Capabilities</span>
           </h2>
 
           <p className="text-gray-300 text-lg leading-relaxed">
-            I possess a diverse set of technical skills that enable me to tackle complex engineering
-            challenges with ease. From developing responsive, high-performance web applications to
-            optimizing backend architectures and APIs, I bring an adaptable, production-focused approach.
+            A balanced blend of <span className="text-[#1cdce8] font-medium">AI &amp; LLM integration</span>,
+            full-stack web engineering, e-commerce platforms, and{' '}
+            <span className="text-[#bb77ed] font-medium">operations &amp; business support</span>—covering
+            everything from prompt workflows and REST APIs to data validation, Excel, and QA.
           </p>
 
           {/* Category Filter Tabs */}
@@ -113,7 +122,8 @@ export default function SkillsSection() {
             Continuous Learning & Adaptability
           </h3>
           <p className="text-sm text-gray-400">
-            Currently deepening expertise in Next.js 15, TypeScript, cloud deployments, and modern full-stack architectures.
+            Currently advancing practical <span className="text-[#1cdce8]">Generative AI &amp; LLM workflows</span>,
+            Next.js, TypeScript, Laravel architectures, and structured business operations &amp; data quality systems.
           </p>
         </div>
       </div>

@@ -4,7 +4,7 @@ import { useState } from 'react';
 import Image from 'next/image';
 import { db } from '@/lib/firebase';
 import { collection, addDoc } from 'firebase/firestore';
-import { Mail, Send, CheckCircle2, AlertCircle, MessageSquare, Linkedin, Github, Instagram } from 'lucide-react';
+import { Mail, Send, CheckCircle2, AlertCircle, MessageSquare, Linkedin, Github, Instagram, Phone, MapPin } from 'lucide-react';
 
 export default function ContactSection() {
   const [name, setName] = useState('');
@@ -86,10 +86,32 @@ export default function ContactSection() {
           </div>
 
           <div className="space-y-3 text-center sm:text-left">
-            <h3 className="text-xl font-bold text-white">Connect on Social Media</h3>
+            <h3 className="text-xl font-bold text-white">Connect Directly</h3>
             <p className="text-sm text-gray-300">
-              Have an idea, project inquiry, or just want to chat about web technology? Feel free to connect!
+              Looking for a Full Stack Developer, AI &amp; LLM Integrator, or Operations &amp; Business Support specialist? Let&apos;s talk!
             </p>
+          </div>
+
+          {/* Direct Contact Details */}
+          <div className="space-y-2.5 text-sm">
+            <a
+              href="mailto:prajjwalverse@gmail.com"
+              className="flex items-center gap-3 p-3 rounded-xl bg-white/5 hover:bg-[#1cdce8]/10 border border-white/10 hover:border-[#1cdce8]/40 transition-all text-gray-300 hover:text-white"
+            >
+              <Mail className="w-4 h-4 text-[#1cdce8] shrink-0" />
+              <span className="truncate">prajjwalverse@gmail.com</span>
+            </a>
+            <a
+              href="tel:+916367135106"
+              className="flex items-center gap-3 p-3 rounded-xl bg-white/5 hover:bg-[#bb77ed]/10 border border-white/10 hover:border-[#bb77ed]/40 transition-all text-gray-300 hover:text-white"
+            >
+              <Phone className="w-4 h-4 text-[#bb77ed] shrink-0" />
+              <span>+91 6367135106</span>
+            </a>
+            <div className="flex items-center gap-3 p-3 rounded-xl bg-white/5 border border-white/10 text-gray-300">
+              <MapPin className="w-4 h-4 text-[#00D763] shrink-0" />
+              <span>Jaipur, Rajasthan, India</span>
+            </div>
           </div>
 
           {/* Social Icons */}

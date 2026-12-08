@@ -8,21 +8,22 @@ export default function HeroSection() {
   const [copied, setCopied] = useState(false);
 
   const roles = [
-    'WEB DEVELOPER',
-    'WEB DESIGNER',
-    'FREELANCER',
     'FULL STACK DEVELOPER',
+    'AI & LLM INTEGRATOR',
+    'WEB & E-COMMERCE DEV',
+    'OPERATIONS & TECH SUPPORT',
   ];
 
   const codeSnippet = `const prajjwal = {
   name: "Prajjwal Shrimal",
-  title: "Full Stack Web Developer",
-  location: "India",
-  experience: "2+ Years",
+  title: "Full Stack Developer | AI & Operations",
+  location: "Jaipur, India",
+  experience: "3+ Years",
   skills: {
+    ai: ["OpenAI / LLM APIs", "Prompt Engineering", "AI Workflows"],
     frontend: ["Next.js", "React", "TailwindCSS"],
     backend: ["Laravel", "PHP", "Node.js", "REST APIs"],
-    database: ["MySQL", "Firebase", "PostgreSQL"],
+    operations: ["Data Validation", "QA & Process Support"],
   },
   status: "Open to Full-time & Freelance",
   hireable: true,
@@ -67,8 +68,11 @@ export default function HeroSection() {
             </div>
 
             <p className="text-gray-300 text-lg sm:text-xl max-w-2xl leading-relaxed">
-              &ldquo;Welcome to my digital space! I craft modern, responsive web experiences—combining
-              elegant UI design with scalable backend technology to make your online presence stand out.&rdquo;
+              &ldquo;Welcome to my digital space! I build scalable full-stack web platforms,{' '}
+              <span className="text-[#1cdce8] font-medium">AI &amp; LLM-powered workflows</span>,
+              e-commerce solutions, and reliable{' '}
+              <span className="text-[#bb77ed] font-medium">business operations systems</span>{' '}
+              that deliver real-world impact.&rdquo;
             </p>
 
             {/* CTAs */}
@@ -90,16 +94,16 @@ export default function HeroSection() {
             {/* Quick highlight cards */}
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-4 pt-8 border-t border-white/10">
               <div className="p-3 rounded-lg bg-white/5 border border-white/5">
-                <p className="text-2xl font-bold text-[#1cdce8]">2+ Years</p>
+                <p className="text-2xl font-bold text-[#1cdce8]">3+ Years</p>
                 <p className="text-xs text-gray-400 mt-0.5">Industry Experience</p>
               </div>
               <div className="p-3 rounded-lg bg-white/5 border border-white/5">
-                <p className="text-2xl font-bold text-[#bb77ed]">10+ Projects</p>
-                <p className="text-xs text-gray-400 mt-0.5">Delivered Successfully</p>
+                <p className="text-2xl font-bold text-[#bb77ed]">AI &amp; LLM</p>
+                <p className="text-xs text-gray-400 mt-0.5">Chatbots, Prompts &amp; Workflows</p>
               </div>
               <div className="col-span-2 sm:col-span-1 p-3 rounded-lg bg-white/5 border border-white/5">
-                <p className="text-2xl font-bold text-[#00D763]">Full Stack</p>
-                <p className="text-xs text-gray-400 mt-0.5">PHP, Laravel, JS, Next</p>
+                <p className="text-2xl font-bold text-[#00D763]">Full Stack &amp; Ops</p>
+                <p className="text-xs text-gray-400 mt-0.5">Web Apps, E-Commerce &amp; QA</p>
               </div>
             </div>
           </div>
@@ -162,6 +166,7 @@ export default function HeroSection() {
                       <div>12</div>
                       <div>13</div>
                       <div>14</div>
+                      <div>15</div>
                     </div>
 
                     {/* Syntax Highlighted Code */}
@@ -181,25 +186,36 @@ export default function HeroSection() {
                       <div className="pl-4">
                         <span className="text-[#1cdce8]">title</span>
                         <span className="text-gray-400">:</span>{' '}
-                        <span className="text-[#00D763]">&quot;Full Stack Web Developer&quot;</span>
+                        <span className="text-[#00D763]">&quot;Full Stack | AI &amp; Ops&quot;</span>
                         <span className="text-gray-400">,</span>
                       </div>
                       <div className="pl-4">
                         <span className="text-[#1cdce8]">location</span>
                         <span className="text-gray-400">:</span>{' '}
-                        <span className="text-[#00D763]">&quot;India&quot;</span>
+                        <span className="text-[#00D763]">&quot;Jaipur, India&quot;</span>
                         <span className="text-gray-400">,</span>
                       </div>
                       <div className="pl-4">
                         <span className="text-[#1cdce8]">experience</span>
                         <span className="text-gray-400">:</span>{' '}
-                        <span className="text-[#00D763]">&quot;2+ Years&quot;</span>
+                        <span className="text-[#00D763]">&quot;3+ Years&quot;</span>
                         <span className="text-gray-400">,</span>
                       </div>
                       <div className="pl-4">
                         <span className="text-[#1cdce8]">skills</span>
                         <span className="text-gray-400">:</span>{' '}
                         <span className="text-gray-300">&#123;</span>
+                      </div>
+                      <div className="pl-8">
+                        <span className="text-[#bb77ed]">ai</span>
+                        <span className="text-gray-400">:</span>{' '}
+                        <span className="text-gray-400">[</span>
+                        <span className="text-[#00D763]">&quot;LLM APIs&quot;</span>
+                        <span className="text-gray-400">,</span>{' '}
+                        <span className="text-[#00D763]">&quot;Prompts&quot;</span>
+                        <span className="text-gray-400">,</span>{' '}
+                        <span className="text-[#00D763]">&quot;Workflows&quot;</span>
+                        <span className="text-gray-400">],</span>
                       </div>
                       <div className="pl-8">
                         <span className="text-[#bb77ed]">frontend</span>
@@ -220,16 +236,16 @@ export default function HeroSection() {
                         <span className="text-gray-400">,</span>{' '}
                         <span className="text-[#00D763]">&quot;PHP&quot;</span>
                         <span className="text-gray-400">,</span>{' '}
-                        <span className="text-[#00D763]">&quot;REST APIs&quot;</span>
+                        <span className="text-[#00D763]">&quot;Node.js&quot;</span>
                         <span className="text-gray-400">],</span>
                       </div>
                       <div className="pl-8">
-                        <span className="text-[#bb77ed]">database</span>
+                        <span className="text-[#bb77ed]">ops</span>
                         <span className="text-gray-400">:</span>{' '}
                         <span className="text-gray-400">[</span>
-                        <span className="text-[#00D763]">&quot;MySQL&quot;</span>
+                        <span className="text-[#00D763]">&quot;Data QA&quot;</span>
                         <span className="text-gray-400">,</span>{' '}
-                        <span className="text-[#00D763]">&quot;Firebase&quot;</span>
+                        <span className="text-[#00D763]">&quot;Process Support&quot;</span>
                         <span className="text-gray-400">],</span>
                       </div>
                       <div className="pl-4">

@@ -7,7 +7,7 @@ export default function Footer() {
         <div className="text-center md:text-left">
           <p className="text-white font-medium text-base">Prajjwal Shrimal</p>
           <p className="text-xs text-gray-500 mt-1">
-            Full Stack Web Developer & Designer
+            Full Stack Developer • AI &amp; LLM Integration • Business Operations
           </p>
         </div>
 

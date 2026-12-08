@@ -7,19 +7,23 @@ import CustomCursor from '@/components/CustomCursor';
 import SecurityShield from '@/components/SecurityShield';
 
 export const metadata: Metadata = {
-  title: 'Prajjwal Shrimal | Full Stack Web Developer & Designer',
+  title: 'Prajjwal Shrimal | Full Stack Developer, AI & LLM Integration & Operations',
   description:
-    'Portfolio of Prajjwal Shrimal - Full Stack Web Developer specializing in Next.js, React, Laravel, PHP, and modern web solutions.',
+    'Portfolio of Prajjwal Shrimal — Full Stack Web Developer, AI & LLM Integration Specialist, and Operations & Business Support Professional with 3+ years of experience.',
   icons: {
     icon: '/logo.png',
   },
   keywords: [
     'Prajjwal Shrimal',
-    'Web Developer',
     'Full Stack Developer',
+    'AI & LLM Integration',
+    'OpenAI API',
+    'Prompt Engineering',
+    'Operations & Business Support',
     'Next.js',
     'React',
     'Laravel',
+    'PHP',
     'Portfolio',
   ],
 };

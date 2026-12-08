@@ -1,5 +1,5 @@
 import { education, experience } from '@/data/experience';
-import { Download, GraduationCap, Briefcase, Calendar, ArrowRight, UserCheck } from 'lucide-react';
+import { Download, GraduationCap, Briefcase, Calendar, ArrowRight, UserCheck, Cpu, Code2, ClipboardCheck } from 'lucide-react';
 
 export default function AboutSection() {
   return (
@@ -18,18 +18,21 @@ export default function AboutSection() {
 
           <div className="space-y-4 text-gray-300 text-base sm:text-lg leading-relaxed">
             <p>
-              I&apos;m Prajjwal Shrimal, a passionate web developer with extensive hands-on experience in
-              modern full-stack systems, PHP, Laravel, Next.js, React, and WordPress. I thrive on
-              solving complex problems and crafting intuitive, user-friendly digital experiences.
+              I&apos;m Prajjwal Shrimal, a versatile Full Stack Developer and Business Operations
+              Professional with <span className="text-white font-semibold">3+ years of combined experience</span> building
+              scalable web applications, e-commerce platforms, and custom business solutions using
+              PHP, Laravel, Next.js, React, MySQL, WordPress, and Shopify.
             </p>
             <p>
-              With a solid foundation in computer applications and modern web standards, I continuously
-              stay updated with the latest industry tooling. I excel across frontend and backend engineering,
-              database optimization, and seamless API integrations.
+              I specialize in integrating <span className="text-[#1cdce8] font-semibold">AI &amp; LLM capabilities</span>{' '}
+              into real-world applications—from OpenAI/LLM API integrations and prompt engineering
+              to intelligent technical chatbots and automated AI document summarization workflows.
             </p>
             <p>
-              I love collaborating with cross-functional teams, brainstorming innovative ideas, and building
-              scalable architectures that deliver measurable value to users.
+              Beyond engineering, I bring strong <span className="text-[#bb77ed] font-semibold">operations &amp; business support</span>{' '}
+              discipline: data management and validation, quality assurance checks, issue investigation,
+              digital documentation, and cross-functional coordination to keep both technical and non-technical
+              teams moving smoothly.
             </p>
           </div>
 
@@ -59,25 +62,65 @@ export default function AboutSection() {
           <div className="space-y-3 text-sm">
             <div className="flex justify-between py-1 border-b border-white/5">
               <span className="text-gray-400">Location:</span>
-              <span className="text-white font-medium">India</span>
+              <span className="text-white font-medium">Jaipur, Rajasthan, India</span>
+            </div>
+            <div className="flex justify-between py-1 border-b border-white/5">
+              <span className="text-gray-400">Experience:</span>
+              <span className="text-white font-medium">3+ Years</span>
             </div>
             <div className="flex justify-between py-1 border-b border-white/5">
               <span className="text-gray-400">Education:</span>
-              <span className="text-white font-medium">MCA (Manipal University)</span>
+              <span className="text-white font-medium">MCA (Manipal Univ. Jaipur)</span>
             </div>
             <div className="flex justify-between py-1 border-b border-white/5">
-              <span className="text-gray-400">Role:</span>
-              <span className="text-white font-medium">Full Stack Developer</span>
+              <span className="text-gray-400">Target Roles:</span>
+              <span className="text-[#1cdce8] font-medium text-right">Full Stack • AI • Operations</span>
             </div>
             <div className="flex justify-between py-1 border-b border-white/5">
-              <span className="text-gray-400">Focus:</span>
-              <span className="text-[#1cdce8] font-medium">Next.js, Laravel, Full-Stack</span>
+              <span className="text-gray-400">Languages:</span>
+              <span className="text-white font-medium">English, Hindi</span>
             </div>
             <div className="flex justify-between py-1">
               <span className="text-gray-400">Availability:</span>
-              <span className="text-[#00D763] font-medium">Open to Opportunities</span>
+              <span className="text-[#00D763] font-medium">Full-time &amp; Freelance</span>
             </div>
           </div>
+        </div>
+      </div>
+
+      {/* Role Versatility / What I Bring to Every Team */}
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12 md:mb-14">
+        <div className="p-6 rounded-2xl glow-card space-y-3">
+          <div className="w-11 h-11 rounded-xl bg-[#1cdce8]/10 border border-[#1cdce8]/20 flex items-center justify-center text-[#1cdce8]">
+            <Cpu className="w-6 h-6" />
+          </div>
+          <h3 className="text-lg font-bold text-white">AI &amp; LLM Integration</h3>
+          <p className="text-sm text-gray-300 leading-relaxed">
+            Designing prompt workflows, integrating OpenAI / LLM APIs, and building practical AI
+            solutions like technical chatbots and automated PDF/document summarization pipelines.
+          </p>
+        </div>
+
+        <div className="p-6 rounded-2xl glow-card space-y-3">
+          <div className="w-11 h-11 rounded-xl bg-[#bb77ed]/10 border border-[#bb77ed]/20 flex items-center justify-center text-[#bb77ed]">
+            <Code2 className="w-6 h-6" />
+          </div>
+          <h3 className="text-lg font-bold text-white">Full Stack &amp; E-Commerce</h3>
+          <p className="text-sm text-gray-300 leading-relaxed">
+            End-to-end engineering with Laravel, PHP, Next.js, React, Node.js, MySQL, WordPress, and
+            Shopify—covering REST APIs, Eloquent ORM, Queues &amp; Jobs, and responsive UI.
+          </p>
+        </div>
+
+        <div className="p-6 rounded-2xl glow-card space-y-3">
+          <div className="w-11 h-11 rounded-xl bg-[#00D763]/10 border border-[#00D763]/20 flex items-center justify-center text-[#00D763]">
+            <ClipboardCheck className="w-6 h-6" />
+          </div>
+          <h3 className="text-lg font-bold text-white">Operations &amp; Business Support</h3>
+          <p className="text-sm text-gray-300 leading-relaxed">
+            Reliable execution in data validation, quality checks, issue investigation, digital
+            documentation, Excel reporting, and structured process coordination for business teams.
+          </p>
         </div>
       </div>
 

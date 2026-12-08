@@ -10,6 +10,22 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: "techbot-ai",
+    title: "TechBot – AI Technical Chatbot",
+    description:
+      "An AI-powered chatbot application integrated with LLM APIs that processes user and technical queries, applies smart query filtering, and returns accurate AI-generated responses.",
+    image: "/ai-chatbot.svg",
+    tags: ["AI", "LLM API", "Prompt Engineering", "Chatbot"],
+  },
+  {
+    id: "ai-doc-summarization",
+    title: "AI-Powered Document Summarization",
+    description:
+      "An AI-assisted document-processing workflow combining PDF compression, page conversion, and automated content summarization powered by LLM prompts and background job queues.",
+    image: "/ai-docs.svg",
+    tags: ["AI", "PDF Processing", "LLM Workflow", "Automation"],
+  },
+  {
     id: "omybills",
     title: "OMyBills (App + API)",
     description:
@@ -34,26 +50,26 @@ export const projects: Project[] = [
     tags: ["Laravel", "QR Check-in", "APIs", "Workflow"],
   },
   {
+    id: "shopify-ecommerce",
+    title: "Shopify E-Commerce Solutions",
+    description:
+      "Storefront customization and e-commerce enhancements including custom theme sections, structured product data handling, optimized product experiences, and seamless cart functionality.",
+    image: "/shopify.webp",
+    tags: ["Shopify", "E-Commerce", "Data Validation", "UX"],
+  },
+  {
     id: "king-joinery",
     title: "King Joinery",
     description:
-    "A premium joinery and carpentry service website featuring a clean aesthetic, service showcase, and custom-built responsive layouts.",
+      "A premium joinery and carpentry service website featuring a clean aesthetic, service showcase, and custom-built responsive layouts.",
     image: "/king joinery.png",
     tags: ["Web Design", "Tailwind CSS", "JavaScript", "Responsive"],
   },
-  // {
-  //   id: "file-management-system",
-  //   title: "File Management System",
-  //   description:
-  //     "A Laravel solution for secure file handling, user roles, folder management, and administrative controls.",
-  //   image: "/file-mgmt.jpeg",
-  //   tags: ["Laravel", "PHP", "MySQL", "Authentication"],
-  // },
   {
     id: "astrology-web",
     title: "Astrology Web",
     description:
-    "A WordPress-based astrology platform offering horoscope services, appointment booking, and a modern responsive UI.",
+      "A WordPress-based astrology platform offering horoscope services, appointment booking, structured content management, and a modern responsive UI.",
     image: "/astrologer.jpg",
     tags: ["WordPress", "UI/UX", "PHP", "E-Commerce"],
   },
