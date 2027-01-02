@@ -1,7 +1,20 @@
-import { education, experience } from '@/data/experience';
+'use client';
+
+import { useEffect, useState } from 'react';
+import { education as fallbackEducation, experience as fallbackExperience, type TimelineItem } from '@/data/experience';
+import { subscribeTimeline } from '@/lib/db';
 import { Download, GraduationCap, Briefcase, Calendar, ArrowRight, UserCheck, Cpu, Code2, ClipboardCheck } from 'lucide-react';
 
 export default function AboutSection() {
+  const [experience, setExperience] = useState<TimelineItem[]>(fallbackExperience);
+  const [education, setEducation] = useState<TimelineItem[]>(fallbackEducation);
+
+  useEffect(() => {
+    return subscribeTimeline((data) => {
+      setExperience(data.experience);
+      setEducation(data.education);
+    });
+  }, []);
   return (
     <section id="about" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 md:py-10 scroll-mt-24">
       {/* Intro Section */}

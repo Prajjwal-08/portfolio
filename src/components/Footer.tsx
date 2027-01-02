@@ -44,6 +44,12 @@ export default function Footer() {
           >
             Instagram
           </a>
+          <Link
+            href="/admin"
+            className="text-gray-500 hover:text-[#1cdce8] transition-colors"
+          >
+            Admin
+          </Link>
         </div>
 
         <p className="text-xs text-gray-500 text-center md:text-right">

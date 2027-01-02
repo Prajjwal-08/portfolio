@@ -54,6 +54,8 @@ export default function Navbar() {
       setActiveSection(targetId);
       // update URL hash cleanly without jumping
       window.history.pushState(null, '', `#${targetId}`);
+    } else {
+      window.location.href = `/#${targetId}`;
     }
     setIsOpen(false);
   };

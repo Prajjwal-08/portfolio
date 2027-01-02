@@ -2,13 +2,19 @@
 
 import { useEffect, useState } from 'react';
 import Image from 'next/image';
-import { projects, type Project } from '@/data/projects';
+import { projects as fallbackProjects, type Project } from '@/data/projects';
+import { subscribeProjects } from '@/lib/db';
 import { ExternalLink, Github, FolderGit2, Search, Eye, X, Users, Briefcase, CheckCircle2, Sparkles } from 'lucide-react';
 
 export default function ProjectsSection() {
+  const [projectList, setProjectList] = useState<Project[]>(fallbackProjects);
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedTag, setSelectedTag] = useState<string>('All');
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
+
+  useEffect(() => {
+    return subscribeProjects((data) => setProjectList(data));
+  }, []);
 
   useEffect(() => {
     if (!selectedProject) return;
@@ -30,9 +36,9 @@ export default function ProjectsSection() {
   }, [selectedProject]);
 
   // Collect all unique tags
-  const allTags = ['All', ...Array.from(new Set(projects.flatMap((p) => p.tags)))];
+  const allTags = ['All', ...Array.from(new Set(projectList.flatMap((p) => p.tags)))];
 
-  const filteredProjects = projects.filter((project) => {
+  const filteredProjects = projectList.filter((project) => {
     const matchesSearch =
       project.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
       project.description.toLowerCase().includes(searchQuery.toLowerCase());

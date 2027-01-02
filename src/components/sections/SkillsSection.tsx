@@ -1,8 +1,9 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import Image from 'next/image';
-import { skills } from '@/data/skills';
+import { skills as fallbackSkills, type Skill } from '@/data/skills';
+import { subscribeSkills } from '@/lib/db';
 import { Wrench, Sparkles } from 'lucide-react';
 
 const categories = [
@@ -16,12 +17,17 @@ const categories = [
 ] as const;
 
 export default function SkillsSection() {
+  const [skillList, setSkillList] = useState<Skill[]>(fallbackSkills);
   const [activeCategory, setActiveCategory] = useState<string>('All');
+
+  useEffect(() => {
+    return subscribeSkills((data) => setSkillList(data));
+  }, []);
 
   const filteredSkills =
     activeCategory === 'All'
-      ? skills
-      : skills.filter((skill) => skill.category === activeCategory);
+      ? skillList
+      : skillList.filter((skill) => skill.category === activeCategory);
 
   return (
     <section id="skills" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 md:py-10 scroll-mt-24">
