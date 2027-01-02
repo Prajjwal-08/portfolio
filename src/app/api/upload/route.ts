@@ -22,11 +22,11 @@ export async function POST(req: NextRequest) {
       if (ext !== ".pdf") {
         return NextResponse.json({ error: "Only PDF files are allowed for CV" }, { status: 400 });
       }
-      const filePath = path.join(process.cwd(), "public", "cv-Prajjwal-Shrimal.pdf");
+      const filePath = path.join(process.cwd(), "public", "Prajjwal-Shrimal.pdf");
       await writeFile(filePath, buffer);
       return NextResponse.json({
         success: true,
-        url: "/cv-Prajjwal-Shrimal.pdf",
+        url: "/Prajjwal-Shrimal.pdf",
         fileName: file.name,
       });
     }

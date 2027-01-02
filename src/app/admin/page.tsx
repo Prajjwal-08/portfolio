@@ -1009,7 +1009,7 @@ export default function AdminPage() {
             </h2>
             <p className="text-xs text-gray-400 leading-relaxed">
               Upload an updated PDF of your resume. This overwrites{' '}
-              <span className="text-[#1cdce8] font-mono">/cv-Prajjwal-Shrimal.pdf</span> used by
+              <span className="text-[#1cdce8] font-mono">/Prajjwal-Shrimal.pdf</span> used by
               the Hero &amp; About download buttons.
             </p>
           </div>
@@ -1041,7 +1041,7 @@ export default function AdminPage() {
 
             <div className="flex items-center justify-between gap-4 pt-2">
               <a
-                href="/cv-Prajjwal-Shrimal.pdf"
+                href="/Prajjwal-Shrimal.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-xs text-gray-400 hover:text-white underline flex items-center gap-1.5"

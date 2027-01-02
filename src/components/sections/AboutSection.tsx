@@ -51,7 +51,7 @@ export default function AboutSection() {
 
           <div className="pt-4 flex flex-wrap gap-4">
             <a
-              href="/cv-Prajjwal-Shrimal.pdf"
+              href="/Prajjwal-Shrimal.pdf"
               download
               className="btn-neon"
             >
